@@ -1,27 +1,3 @@
-# Python
-__pycache__/
-*.py[cod]
-
-# Virtual environment
-venv/
-.venv/
-env/
-
-# Environment variables / secrets
-.env
-.env.*
-
-# Streamlit
-.streamlit/secrets.toml
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.log
+Add-Content .gitignore "__pycache__/"
+Add-Content .gitignore "*.pyc"
+Add-Content .gitignore ".env"
